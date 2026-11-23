@@ -9,13 +9,13 @@ three hypothesis tests (t-test, chi-square, ANOVA), physics-based feature engine
 (mechanical power, tool wear × torque, temperature difference) and three classifiers (logistic
 regression, decision tree, random forest).
 
-**Headline result:** a tuned random forest catches 58 of the 66 failures in the held-out test set
+**Result:** a tuned random forest catches 58 of the 66 failures in the held-out test set
 with 3 false alarms (F1 = 0.91, ROC-AUC = 0.99). Most of the failures it misses are tool-wear
 failures, whose timing the simulator randomises.
 
 ## Files
 
-| Path | What it is |
+| Path | Description |
 |---|---|
 | `EGN2203_Project_GroupX.ipynb` | The project report: code, results and interpretation. Rename `X` to the group number before submitting. |
 | `requirements.txt` | Exact package versions used to produce the results |
