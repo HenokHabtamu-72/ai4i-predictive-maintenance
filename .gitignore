@@ -1,7 +1,11 @@
-.venv
-/data
+.venv/
+/data/
+/ai4i2020.csv
+/ai4i2020_clean.csv
 .ipynb_checkpoints/
 __pycache__/
-
-# dummy notebook for testing purposes
-dummy_notebook.ipynb    
+*.py[cod]
+dummy_notebook.ipynb
+/EGN2203_executed.ipynb
+.DS_Store
+Thumbs.db
